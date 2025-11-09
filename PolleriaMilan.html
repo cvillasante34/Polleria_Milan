@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Carta - Pollos y Parrillas</title>
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Pequeños ajustes visuales */
+    .menu-item { transition: transform .12s ease; }
+    .menu-item:hover { transform: translateY(-4px); }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <header class="bg-white shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-12 h-12 bg-cover rounded-full" style="background-image:url('https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=')"></div>
+        <div>
+          <h1 class="text-xl font-bold">Mi Pollería</h1>
+          <p class="text-sm text-gray-500">Pollos y Parrillas - Carta</p>
+        </div>
+      </div>
+      <nav class="hidden md:flex gap-4">
+        <a href="#carta" class="text-sm hover:text-blue-600">Carta</a>
+        <a href="#promos" class="text-sm hover:text-blue-600">Promos</a>
+        <a href="#local" class="text-sm hover:text-blue-600">Local</a>
+        <a href="#contacto" class="text-sm hover:text-blue-600">Contacto</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden p-2">
+        ☰
+      </button>
+    </div>
+    <div id="mobileNav" class="md:hidden px-4 pb-4 hidden">
+      <a href="#carta" class="block py-2">Carta</a>
+      <a href="#promos" class="block py-2">Promos</a>
+      <a href="#local" class="block py-2">Local</a>
+      <a href="#contacto" class="block py-2">Contacto</a>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto p-6">
+    <!-- Hero -->
+    <section class="grid md:grid-cols-2 gap-6 items-center mb-8">
+      <div>
+        <h2 class="text-3xl font-extrabold">Nuestra Carta</h2>
+        <p class="mt-2 text-gray-600">Pollo a la brasa, parrillas, platos criollos, pastas, bebidas y más. Explora nuestras categorías y encuentra tu favorito.</p>
+        <div class="mt-4 flex gap-3">
+          <a href="#carta" class="px-4 py-2 bg-blue-600 text-white rounded shadow">Ver carta</a>
+          <a href="#promos" class="px-4 py-2 border border-gray-300 rounded">Promociones</a>
+        </div>
+      </div>
+      <div class="rounded overflow-hidden shadow-lg">
+        <img src="https://images.unsplash.com/photo-1604908177522-7c2b1a8b3d1b?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=" alt="Pollo a la brasa" class="w-full h-64 object-cover">
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="mb-6">
+      <h3 class="text-xl font-semibold mb-3">Categorías</h3>
+      <div class="flex flex-wrap gap-3">
+        <button class="category-btn px-3 py-1 rounded bg-white shadow-sm" data-cat="all">Todas</button>
+        <button class="category-btn px-3 py-1 rounded bg-white shadow-sm" data-cat="pollos">Pollo a la Brasa</button>
+        <button class="category-btn px-3 py-1 rounded bg-white shadow-sm" data-cat="combos">Combos</button>
+        <button class="category-btn px-3 py-1 rounded bg-white shadow-sm" data-cat="parrillas">Parrillas</button>
+        <button class="category-btn px-3 py-1 rounded bg-white shadow-sm" data-cat="criollos">Platos Criollos</button>
+        <button class="category-btn px-3 py-1 rounded bg-white shadow-sm" data-cat="pastas">Pastas</button>
+        <button class="category-btn px-3 py-1 rounded bg-white shadow-sm" data-cat="bebidas">Bebidas</button>
+      </div>
+    </section>
+
+    <!-- Menu Grid -->
+    <section id="carta" class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+      <!-- Ejemplo de item -->
+      <article class="menu-item p-4 bg-white rounded shadow-sm" data-category="pollos">
+        <div class="flex items-start gap-3">
+          <div class="w-24 h-24 bg-gray-100 rounded overflow-hidden flex-shrink-0">
+            <img src="https://images.unsplash.com/photo-1541542684-6e5b7d3d1d9f?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=" alt="Combo 1" class="w-full h-full object-cover">
+          </div>
+          <div class="flex-1">
+            <h4 class="font-bold">COMBO 1 - 1/4 POLLO (PIERNA)</h4>
+            <p class="text-sm text-gray-600 mt-1">1/4 Pollo a la leña (pierna) + Papas + Ensalada + Gaseosa</p>
+            <div class="mt-2 flex items-center justify-between">
+              <span class="text-lg font-semibold">S/ 23.00</span>
+              <button class="px-3 py-1 text-sm rounded border">Agregar</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="menu-item p-4 bg-white rounded shadow-sm" data-category="pollos">
+        <div class="flex items-start gap-3">
+          <div class="w-24 h-24 bg-gray-100 rounded overflow-hidden flex-shrink-0">
+            <img src="https://images.unsplash.com/photo-1604908177522-7c2b1a8b3d1b?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=" alt="1/2 Pollo" class="w-full h-full object-cover">
+          </div>
+          <div class="flex-1">
+            <h4 class="font-bold">½ POLLO A LA LEÑA</h4>
+            <p class="text-sm text-gray-600 mt-1">½ Pollo + Papas + Ensalada + Cremas caseras</p>
+            <div class="mt-2 flex items-center justify-between">
+              <span class="text-lg font-semibold">S/ 39.00</span>
+              <button class="px-3 py-1 text-sm rounded border">Agregar</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="menu-item p-4 bg-white rounded shadow-sm" data-category="parrillas">
+        <div class="flex items-start gap-3">
+          <div class="w-24 h-24 bg-gray-100 rounded overflow-hidden flex-shrink-0">
+            <img src="https://images.unsplash.com/photo-1555992336-03a23c4aa5a6?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=" alt="Parrilla" class="w-full h-full object-cover">
+          </div>
+          <div class="flex-1">
+            <h4 class="font-bold">BIFE ANGOSTO A LA PARRILLA (340 gr)</h4>
+            <p class="text-sm text-gray-600 mt-1">+ Papas artesanales + Ensalada</p>
+            <div class="mt-2 flex items-center justify-between">
+              <span class="text-lg font-semibold">S/ 47.00</span>
+              <button class="px-3 py-1 text-sm rounded border">Agregar</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="menu-item p-4 bg-white rounded shadow-sm" data-category="criollos">
+        <div class="flex items-start gap-3">
+          <div class="w-24 h-24 bg-gray-100 rounded overflow-hidden flex-shrink-0">
+            <img src="https://images.unsplash.com/photo-1604908177522-7c2b1a8b3d1b?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=" alt="Lomo saltado" class="w-full h-full object-cover">
+          </div>
+          <div class="flex-1">
+            <h4 class="font-bold">LOMO SALTADO</h4>
+            <p class="text-sm text-gray-600 mt-1">Acompañado de cremas de la casa</p>
+            <div class="mt-2 flex items-center justify-between">
+              <span class="text-lg font-semibold">S/ 30.00</span>
+              <button class="px-3 py-1 text-sm rounded border">Agregar</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Bebidas -->
+      <article class="menu-item p-4 bg-white rounded shadow-sm" data-category="bebidas">
+        <div class="flex items-start gap-3">
+          <div class="w-24 h-24 bg-gray-100 rounded overflow-hidden flex-shrink-0 flex items-center justify-center text-sm">Bebida</div>
+          <div class="flex-1">
+            <h4 class="font-bold">REFRESCO 600 ml</h4>
+            <p class="text-sm text-gray-600 mt-1">Inka Kola / Coca Cola / Pepsi</p>
+            <div class="mt-2 flex items-center justify-between">
+              <span class="text-lg font-semibold">S/ 6.00</span>
+              <button class="px-3 py-1 text-sm rounded border">Agregar</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Más items... copia y pega para añadir -->
+    </section>
+
+    <!-- Promos / QR -->
+    <section id="promos" class="mt-8 bg-white p-4 rounded shadow-sm">
+      <h3 class="text-lg font-semibold mb-2">Promociones</h3>
+      <p class="text-sm text-gray-600">Revisa nuestras promociones. También puedes ver la carta en formato digital usando el QR.</p>
+      <div class="mt-4 flex items-center gap-6">
+        <div class="w-36 h-36 bg-gray-100 flex items-center justify-center rounded">QR</div>
+        <div>
+          <p class="font-semibold">COMBITO - 1/4 POLLO + Papas + Ensalada + Gaseosa</p>
+          <p class="text-sm text-gray-600">S/ 21.50</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="mt-8 text-sm text-gray-600">
+      <h4 class="font-semibold">Contacto y local</h4>
+      <p>Dirección: Av. Ejemplo 123, Ciudad</p>
+      <p>Teléfono: (01) 123-4567</p>
+      <p class="mt-2">Horario: Lun-Dom 11:00 - 23:00</p>
+    </section>
+
+  </main>
+
+  <footer class="bg-white border-t mt-8">
+    <div class="max-w-6xl mx-auto px-4 py-6 text-center text-sm text-gray-500">© 2025 Mi Pollería</div>
+  </footer>
+
+  <script>
+    // menú móvil
+    document.getElementById('menuBtn').addEventListener('click', function(){
+      document.getElementById('mobileNav').classList.toggle('hidden');
+    });
+
+    // filtrado por categoría simple
+    document.querySelectorAll('.category-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const cat = btn.getAttribute('data-cat');
+        document.querySelectorAll('.menu-item').forEach(item => {
+          if(cat === 'all') { item.style.display = '' }
+          else { item.style.display = item.getAttribute('data-category') === cat ? '' : 'none' }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
